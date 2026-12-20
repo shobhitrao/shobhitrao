@@ -53,6 +53,7 @@ An AI-powered document question-answering platform. Users upload documents and a
 An educational FinTech fraud-monitoring platform that combines machine-learning predictions with configurable risk rules to identify suspicious transactions and support investigation workflows.
 
 <p>
+  <a href="https://risklens-pied.vercel.app/"><img src="https://img.shields.io/badge/LIVE_DEMO-6366F1?style=for-the-badge&logo=vercel&logoColor=white" /></a>
   <a href="https://github.com/shobhitrao/RiskLens"><img src="https://img.shields.io/badge/SOURCE_CODE-181717?style=for-the-badge&logo=github&logoColor=white" /></a>
 </p>
 
@@ -74,6 +75,7 @@ An educational FinTech fraud-monitoring platform that combines machine-learning 
 An enterprise-oriented AI workforce platform combining multi-agent orchestration, hybrid RAG, predictive machine learning, deterministic analytics, and human-in-the-loop workflow automation.
 
 <p>
+  <a href="https://resolve-ai-wheat-phi.vercel.app/"><img src="https://img.shields.io/badge/LIVE_DEMO-6366F1?style=for-the-badge&logo=vercel&logoColor=white" /></a>
   <a href="https://github.com/shobhitrao/Resolve-Ai"><img src="https://img.shields.io/badge/SOURCE_CODE-181717?style=for-the-badge&logo=github&logoColor=white" /></a>
 </p>
 
